@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="SLA resin 3D printing service in Vancouver's Lower Mainland. Upload STL, preview in 3D, get an instant quote."
+    />
+    <title>Lower Mainland SLA 3D Printing — Instant Quote</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19h16'/%3E%3Cpath d='M7 19V6l5-2 5 2v13'/%3E%3Cpath d='M7 12h10'/%3E%3C/svg%3E"
+    />
+
+    <!-- No 3D dependencies -->
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="brand">
+          <span class="logo-cube" aria-hidden="true"></span>
+          <span class="brand-text">Lower Mainland SLA 3D Printing</span>
+        </div>
+        <nav class="nav">
+          <a href="#pricing">Pricing</a>
+          <a href="#how">How it works</a>
+          <a href="#contact">Get a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-full">
+        <div class="hero-slider" aria-label="Showcase">
+          <div class="slide is-active">
+            <div class="slide-grid">
+              <img src="assets/1000012883.jpg" alt="Sample 1" />
+              <img src="assets/1000012884.jpg" alt="Sample 2" />
+              <img src="assets/1000012885.jpg" alt="Sample 3" />
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-grid">
+              <img src="assets/1000012886.jpg" alt="Sample 4" />
+              <img src="assets/1000012887.jpg" alt="Sample 5" />
+              <img src="assets/1000012883.jpg" alt="Sample 1 duplicate" />
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-grid">
+              <img src="assets/1000012884.jpg" alt="Sample 2 duplicate" />
+              <img src="assets/1000012885.jpg" alt="Sample 3 duplicate" />
+              <img src="assets/1000012886.jpg" alt="Sample 4 duplicate" />
+            </div>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+        <div class="hero-caption">
+          <div class="container">
+            <h1 class="gradient-text">
+              Precision SLA 3D printing for Vancouver and the Lower Mainland
+            </h1>
+            <p>
+              Email us your STL for a fast quote. Local pickup and fast
+              turnarounds across the Lower Mainland.
+            </p>
+            <a class="cta" href="#contact">Get a quote</a>
+            <div class="badges">
+              <span>Resin: Standard | Tough | Clear</span>
+              <span>Layer height: 50–100 µm</span>
+              <span>Rush options available</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section pricing">
+        <div class="container">
+          <h2>Pricing</h2>
+          <div class="card">
+            <ul class="bullets">
+              <li>
+                <strong>Resin</strong>: $0.42 CAD per cm³ (Standard), $0.48
+                Tough, $0.50 Clear
+              </li>
+              <li><strong>Setup fee</strong>: $20 CAD per job</li>
+              <li>
+                <strong>Post-processing</strong>: supports removal +10%, polish
+                +15% (optional)
+              </li>
+              <li><strong>Painting service</strong>: from $100 CAD+</li>
+              <li><strong>Rush</strong>: +25% (subject to availability)</li>
+            </ul>
+            <p class="fine">
+              Final quotes confirmed after file review for orientation/supports.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section how">
+        <div class="container">
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <h4>Request a quote</h4>
+                <p>Email your STL and requirements via the form below.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <h4>Confirm</h4>
+                <p>
+                  We review orientation/supports and confirm the quote and lead
+                  time.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <h4>Print</h4>
+                <p>
+                  We print in high-resolution SLA resin, then post-process per
+                  your selections.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">4</span>
+              <div>
+                <h4>Pickup or ship</h4>
+                <p>
+                  Pickup in the Lower Mainland or choose local courier/shipping.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div class="card contact-card">
+            <h2>Get a quote</h2>
+            <p>Use the form to compose an email with all details.</p>
+            <form
+              id="quoteForm"
+              class="quote-form"
+              data-recipient="dukenguyennn@gmail.com"
+            >
+              <div class="form-row">
+                <input id="name" type="text" placeholder="Your name" required />
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <input
+                  id="subject"
+                  type="text"
+                  placeholder="Subject (optional)"
+                />
+              </div>
+              <div class="form-row">
+                <select id="materialSel">
+                  <option value="Standard">Material: Standard</option>
+                  <option value="Tough">Material: Tough</option>
+                  <option value="Clear">Material: Clear</option>
+                </select>
+                <select id="resolutionSel">
+                  <option value="100 µm">Resolution: 100 µm</option>
+                  <option value="50 µm">Resolution: 50 µm</option>
+                </select>
+                <input
+                  id="quantity"
+                  type="number"
+                  min="1"
+                  value="1"
+                  placeholder="Quantity"
+                />
+              </div>
+              <textarea
+                id="notes"
+                rows="4"
+                placeholder="Notes: deadline, post-processing (supports removal, polish), painting request, etc."
+              ></textarea>
+              <div class="form-row">
+                <input
+                  id="stlLink"
+                  type="url"
+                  placeholder="Link to STL (Google Drive/Dropbox if file is large)"
+                />
+              </div>
+              <button type="submit" class="cta">Compose email</button>
+              <p class="fine">
+                If your STL is too large for email, upload to Google Drive and
+                paste the share link above.
+              </p>
+            </form>
+          </div>
+          <div class="card service-area">
+            <h3>Service area</h3>
+            <ul class="bullets">
+              <li>Vancouver, Burnaby, Richmond, North Shore</li>
+              <li>Tri-Cities, New Westminster, Surrey, Delta, Langley</li>
+              <li>Pickup available; local courier on request</li>
+            </ul>
+            <div class="asof">As of <span id="asOfDate2"></span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand small">
+            <span class="logo-cube" aria-hidden="true"></span>
+            <span class="brand-text">Lower Mainland SLA 3D Printing</span>
+          </div>
+          <div class="fine">© <span id="year"></span> All rights reserved.</div>
+        </div>
+        <div class="fine right">
+          Estimates for guidance only; final quotes follow file review. STL
+          units assumed millimeters.
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
